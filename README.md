@@ -111,9 +111,9 @@ Buka `http://localhost:8000`.
 
 ## 8. Tautan
 
-- Website: ISI_TAUTAN_GITHUB_PAGES
+- Website: [Github Pages](https://rabaniibnusidiq.github.io/PortalBerita/)
 - Video tutorial: ISI_TAUTAN_VIDEO
-- Repository: ISI_TAUTAN_REPOSITORY
+- Repository: [Repository](https://github.com/rabaniibnusidiq/PortalBerita.git)
 
 ## Screenshot
 | Desktop | Smartphone |
