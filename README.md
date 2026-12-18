@@ -120,9 +120,6 @@ Buka `http://localhost:8000`.
 |---|---|
 | ![Desktop](screenshots/desktop.png) | ![Smartphone](screenshots/mobile.png) |">
 
-## 10. Video Tutorial
-_Belum diunggah._ Tempel tautan YouTube (Unlisted) atau Google Drive di sini:
-`TAUTAN-VIDEO`
 
 ## Penyesuaian dari design.md
 - Jumlah publikasi dibatasi 3 dan fitur "Muat Berita Lainnya" (`tambahan.json`) dihapus.
