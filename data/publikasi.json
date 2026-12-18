@@ -1,0 +1,37 @@
+{
+  "publikasi": [
+    {
+      "id": 1,
+      "jenis": "Berita",
+      "kategori": "Prestasi",
+      "judul": "Tim Mahasiswa Sistem Informasi Raih Juara Lomba Desain Web",
+      "ringkasan": "Karya portal layanan warga mengantar tim meraih juara tingkat regional.",
+      "isi": "Tim mahasiswa Program Studi Sistem Informasi meraih juara pada lomba desain web tingkat regional.\n\nKarya mereka berupa portal layanan warga yang mengutamakan kemudahan akses lewat ponsel.",
+      "penulis": "Redaksi Mahasiswa",
+      "tanggal": "2026-12-02",
+      "gambar": "assets/img/berita.png"
+    },
+    {
+      "id": 2,
+      "jenis": "Artikel",
+      "kategori": "Beasiswa",
+      "judul": "Tips Menyiapkan Berkas Pengajuan Beasiswa",
+      "ringkasan": "Periksa persyaratan lebih awal dan simpan salinan digital dokumen.",
+      "isi": "Baca persyaratan beasiswa sampai selesai sebelum mengumpulkan berkas.\n\nSimpan salinan digital dengan nama file yang jelas, lalu mintalah surat rekomendasi jauh sebelum tenggat.",
+      "penulis": "Tim Redaksi",
+      "tanggal": "2026-11-18",
+      "gambar": "assets/img/artikel.png"
+    },
+    {
+      "id": 3,
+      "jenis": "Pengumuman",
+      "kategori": "Beasiswa",
+      "judul": "Pendaftaran Beasiswa Prestasi Dibuka",
+      "ringkasan": "Berkas diterima di bagian kemahasiswaan sampai 20 Desember 2026.",
+      "isi": "Pendaftaran beasiswa prestasi dibuka untuk mahasiswa aktif.\n\nSerahkan formulir, transkrip nilai, dan bukti prestasi paling lambat 20 Desember 2026.",
+      "penulis": "Bagian Kemahasiswaan",
+      "tanggal": "2026-12-03",
+      "gambar": "assets/img/pengumuman.png"
+    }
+  ]
+}

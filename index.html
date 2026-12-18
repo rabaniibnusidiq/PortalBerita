@@ -1,0 +1,487 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Portal Berita &amp; Informasi Kampus</title>
+    <meta
+      name="description"
+      content="Berita, artikel, dan pengumuman kampus dalam satu portal."
+    />
+    <link rel="icon" href="assets/img/logo.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Merriweather:wght@700;900&display=swap"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <a class="lewati" href="#publikasi">Lewati ke daftar publikasi</a>
+
+    <header class="header">
+      <nav class="container navbar" aria-label="Navigasi utama">
+        <a href="#beranda" class="logo"
+          ><img
+            src="assets/img/logo.png"
+            alt="Logo Portal Kampus"
+            width="50"
+            height="40"
+          />
+          Portal Kampus</a
+        >
+        <button
+          type="button"
+          id="tombolMenu"
+          class="tombol-menu"
+          aria-expanded="false"
+          aria-controls="menu"
+          aria-label="Buka menu"
+        >
+          &#9776;
+        </button>
+        <ul id="menu" class="menu">
+          <li><a href="#beranda" class="nav-link aktif">Beranda</a></li>
+          <li>
+            <a href="#publikasi" class="nav-link" data-jenis="Berita">Berita</a>
+          </li>
+          <li>
+            <a href="#publikasi" class="nav-link" data-jenis="Artikel"
+              >Artikel</a
+            >
+          </li>
+          <li>
+            <a href="#publikasi" class="nav-link" data-jenis="Pengumuman"
+              >Pengumuman</a
+            >
+          </li>
+          <li><a href="#kirim" class="nav-link">Kirim Publikasi</a></li>
+          <li><a href="#kiriman" class="nav-link">Kiriman Saya</a></li>
+          <li><a href="#kontak" class="nav-link">Kontak</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section id="beranda" class="hero">
+        <div class="container hero-isi">
+          <div>
+            <h1>Portal Berita &amp; Informasi Kampus</h1>
+            <p>
+              Berita kegiatan, artikel, dan pengumuman akademik terkumpul di
+              satu tempat agar tidak terlewat. Cari, saring per kategori, baca
+              detailnya, atau kirim usulan publikasi.
+            </p>
+            <form id="formCari" class="cari" role="search">
+              <label for="inputCari" class="sr-only">Cari berita</label>
+              <input
+                type="search"
+                id="inputCari"
+                placeholder="Cari berita..."
+                autocomplete="off"
+              />
+              <button type="submit" class="btn btn-aksen">Cari</button>
+            </form>
+          </div>
+          <img
+            src="assets/img/hero.png"
+            alt="Ilustrasi gedung kampus dengan taman di depannya"
+            width="1280"
+            height="720"
+          />
+        </div>
+      </section>
+
+      <div class="container tata-letak">
+        <section id="publikasi">
+          <h2 id="judulDaftar" class="judul-seksi">Publikasi Terbaru</h2>
+
+          <div
+            class="chips"
+            id="filterJenis"
+            role="group"
+            aria-label="Filter jenis publikasi"
+          >
+            <button
+              type="button"
+              class="chip chip-jenis aktif"
+              data-jenis="Semua"
+              aria-pressed="true"
+            >
+              Semua Jenis
+            </button>
+            <button
+              type="button"
+              class="chip chip-jenis"
+              data-jenis="Berita"
+              aria-pressed="false"
+            >
+              Berita
+            </button>
+            <button
+              type="button"
+              class="chip chip-jenis"
+              data-jenis="Artikel"
+              aria-pressed="false"
+            >
+              Artikel
+            </button>
+            <button
+              type="button"
+              class="chip chip-jenis"
+              data-jenis="Pengumuman"
+              aria-pressed="false"
+            >
+              Pengumuman
+            </button>
+          </div>
+          <div
+            class="chips"
+            id="filterKategori"
+            role="group"
+            aria-label="Filter kategori"
+          >
+            <button
+              type="button"
+              class="chip chip-kategori aktif"
+              data-kategori="Semua"
+              aria-pressed="true"
+            >
+              Semua
+            </button>
+            <button
+              type="button"
+              class="chip chip-kategori"
+              data-kategori="Akademik"
+              aria-pressed="false"
+            >
+              Akademik
+            </button>
+            <button
+              type="button"
+              class="chip chip-kategori"
+              data-kategori="Kemahasiswaan"
+              aria-pressed="false"
+            >
+              Kemahasiswaan
+            </button>
+            <button
+              type="button"
+              class="chip chip-kategori"
+              data-kategori="Prestasi"
+              aria-pressed="false"
+            >
+              Prestasi
+            </button>
+            <button
+              type="button"
+              class="chip chip-kategori"
+              data-kategori="Beasiswa"
+              aria-pressed="false"
+            >
+              Beasiswa
+            </button>
+            <button
+              type="button"
+              class="chip chip-kategori"
+              data-kategori="Kegiatan/Event"
+              aria-pressed="false"
+            >
+              Kegiatan/Event
+            </button>
+            <button
+              type="button"
+              class="chip chip-kategori"
+              data-kategori="Fasilitas"
+              aria-pressed="false"
+            >
+              Fasilitas
+            </button>
+            <button
+              type="button"
+              class="chip chip-kategori"
+              data-kategori="Umum"
+              aria-pressed="false"
+            >
+              Umum
+            </button>
+          </div>
+
+          <div id="statusAjax" aria-live="polite"></div>
+          <div id="daftarPublikasi" class="grid-kartu"></div>
+          <p id="pesanKosong" class="kosong" hidden>
+            Tidak ada publikasi yang cocok.
+          </p>
+        </section>
+
+        <aside id="pengumuman" aria-labelledby="judulPengumuman">
+          <h2 id="judulPengumuman">Pengumuman Terbaru</h2>
+          <div id="accordion"><p class="redup">Belum ada pengumuman.</p></div>
+        </aside>
+      </div>
+
+      <section id="kirim" class="container">
+        <h2 class="judul-seksi">Kirim Publikasi</h2>
+        <p class="redup">
+          Kolom bertanda <span class="wajib">*</span> wajib diisi. Data disimpan
+          hanya di browser ini (simulasi).
+        </p>
+        <form id="formKirim" class="panel form-grid" novalidate>
+          <div class="grup">
+            <label for="nama">Nama lengkap <span class="wajib">*</span></label>
+            <input
+              type="text"
+              id="nama"
+              name="nama"
+              autocomplete="name"
+              aria-required="true"
+              aria-describedby="err-nama"
+            />
+            <small class="error" id="err-nama" aria-live="polite"></small>
+          </div>
+          <div class="grup">
+            <label for="email">Email <span class="wajib">*</span></label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              autocomplete="email"
+              placeholder="nama@domain.com"
+              aria-required="true"
+              aria-describedby="err-email"
+            />
+            <small class="error" id="err-email" aria-live="polite"></small>
+          </div>
+          <div class="grup">
+            <label for="telepon"
+              >Nomor telepon <span class="wajib">*</span></label
+            >
+            <input
+              type="tel"
+              id="telepon"
+              name="telepon"
+              autocomplete="tel"
+              inputmode="tel"
+              placeholder="081234567890"
+              aria-required="true"
+              aria-describedby="err-telepon"
+            />
+            <small class="error" id="err-telepon" aria-live="polite"></small>
+          </div>
+          <div class="grup">
+            <label for="jenis"
+              >Jenis publikasi <span class="wajib">*</span></label
+            >
+            <select
+              id="jenis"
+              name="jenis"
+              aria-required="true"
+              aria-describedby="err-jenis"
+            >
+              <option value="">-- Pilih jenis --</option>
+              <option>Berita</option>
+              <option>Artikel</option>
+              <option>Pengumuman</option>
+            </select>
+            <small class="error" id="err-jenis" aria-live="polite"></small>
+          </div>
+          <div class="grup">
+            <label for="kategori">Kategori <span class="wajib">*</span></label>
+            <select
+              id="kategori"
+              name="kategori"
+              aria-required="true"
+              aria-describedby="err-kategori"
+            >
+              <option value="">-- Pilih kategori --</option>
+              <option>Akademik</option>
+              <option>Kemahasiswaan</option>
+              <option>Prestasi</option>
+              <option>Beasiswa</option>
+              <option>Kegiatan/Event</option>
+              <option>Fasilitas</option>
+              <option>Umum</option>
+            </select>
+            <small class="error" id="err-kategori" aria-live="polite"></small>
+          </div>
+          <div class="grup">
+            <label for="tanggal"
+              >Tanggal kejadian/terbit <span class="wajib">*</span></label
+            >
+            <input
+              type="date"
+              id="tanggal"
+              name="tanggal"
+              aria-required="true"
+              aria-describedby="err-tanggal"
+            />
+            <small class="error" id="err-tanggal" aria-live="polite"></small>
+          </div>
+          <div class="grup penuh">
+            <label for="judul">Judul <span class="wajib">*</span></label>
+            <input
+              type="text"
+              id="judul"
+              name="judul"
+              placeholder="10–100 karakter"
+              aria-required="true"
+              aria-describedby="err-judul"
+            />
+            <small class="error" id="err-judul" aria-live="polite"></small>
+          </div>
+          <div class="grup penuh">
+            <label for="isi">Isi ringkas <span class="wajib">*</span></label>
+            <textarea
+              id="isi"
+              name="isi"
+              rows="5"
+              aria-required="true"
+              aria-describedby="hitung-isi err-isi"
+            ></textarea>
+            <small class="redup" id="hitung-isi">0/30 min</small>
+            <small class="error" id="err-isi" aria-live="polite"></small>
+          </div>
+          <div class="grup penuh">
+            <label for="keterangan">Keterangan tambahan (opsional)</label>
+            <textarea id="keterangan" name="keterangan" rows="2"></textarea>
+          </div>
+          <div class="penuh">
+            <button type="submit" class="btn">Kirim Publikasi</button>
+          </div>
+        </form>
+      </section>
+
+      <section id="kiriman" class="container">
+        <h2 class="judul-seksi">Kiriman Saya</h2>
+        <p id="statistik" class="statistik"></p>
+        <div class="alat-tabel">
+          <label for="cariKiriman">Cari judul/pengirim (maks. 5 hasil)</label>
+          <input type="search" id="cariKiriman" />
+          <label for="filterKiriman">Jenis</label>
+          <select id="filterKiriman">
+            <option>Semua</option>
+            <option>Berita</option>
+            <option>Artikel</option>
+            <option>Pengumuman</option>
+          </select>
+          <button type="button" id="hapusSemua" class="btn btn-bahaya">
+            Hapus Semua
+          </button>
+        </div>
+        <div
+          class="bungkus-tabel"
+          tabindex="0"
+          role="region"
+          aria-label="Tabel kiriman"
+        >
+          <table>
+            <thead>
+              <tr>
+                <th>No</th>
+                <th>Tanggal</th>
+                <th>Jenis</th>
+                <th>Kategori</th>
+                <th>Judul</th>
+                <th>Pengirim</th>
+                <th>Aksi</th>
+              </tr>
+            </thead>
+            <tbody id="tbodyKiriman"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="kontak" class="container">
+        <h2 class="judul-seksi">Kontak</h2>
+        <div class="panel">
+          <address>
+            Jl. Raya Serang-Jakarta, Kalodran, Walantaka, Serang, Banten
+          </address>
+          <p>
+            Usulan publikasi dapat dikirim melalui
+            <a href="#kirim">formulir Kirim Publikasi</a>.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p>Jl. Raya Serang-Jakarta, Kalodran, Walantaka, Serang, Banten</p>
+        <p>
+          <a href="#beranda">Beranda</a> · <a href="#publikasi">Publikasi</a> ·
+          <a href="#kirim">Kirim</a> · <a href="#kontak">Kontak</a>
+        </p>
+        <p>
+          <small
+            >Proyek UAS Pemrograman Web 1. Isi publikasi adalah data contoh,
+            bukan pengumuman resmi.</small
+          >
+        </p>
+        <p>&copy; 2026 Rabani Ibnu Sidiq · 241091700150</p>
+      </div>
+    </footer>
+
+    <div id="modal" class="modal" hidden>
+      <article
+        class="modal-kotak"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="modalJudul"
+      >
+        <button
+          type="button"
+          id="tutupModal"
+          class="tutup"
+          aria-label="Tutup detail"
+        >
+          &times;
+        </button>
+        <img
+          id="modalGambar"
+          src="assets/img/hero.png"
+          alt=""
+          width="960"
+          height="540"
+        />
+        <div class="modal-isi">
+          <p>
+            <span id="modalBadge" class="badge"></span>
+            <span id="modalInfo" class="redup"></span>
+          </p>
+          <h2 id="modalJudul"></h2>
+          <p id="modalPenulis" class="redup"></p>
+          <div id="modalTeks"></div>
+          <h3>Komentar</h3>
+          <ul id="daftarKomentar"></ul>
+          <form id="formKomentar" class="cari">
+            <label for="inputKomentar" class="sr-only">Tulis komentar</label>
+            <input
+              type="text"
+              id="inputKomentar"
+              maxlength="200"
+              placeholder="Tulis komentar singkat..."
+            />
+            <button type="submit" class="btn">Kirim</button>
+          </form>
+          <small class="redup"
+            >Komentar hilang saat halaman dimuat ulang.</small
+          >
+        </div>
+      </article>
+    </div>
+
+    <div id="notif" class="notif" role="status" aria-live="polite"></div>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script>
+      window.jQuery ||
+        document.write(
+          '<script src="js/vendor/jquery-3.7.1.min.js"><\/script>',
+        );
+    </script>
+    <script src="js/app.js"></script>
+    <script src="js/jquery-main.js"></script>
+  </body>
+</html>
