@@ -112,7 +112,7 @@ Buka `http://localhost:8000`.
 ## 8. Tautan
 
 - Website: [Github Pages](https://rabaniibnusidiq.github.io/PortalBerita/)
-- Video tutorial: ISI_TAUTAN_VIDEO
+- Video tutorial: [Implementasi Video](https://drive.google.com/file/d/1BJwIyA0CrBUw226qSYMbbH-QdoPng3PL/view?usp=sharing)
 - Repository: [Repository](https://github.com/rabaniibnusidiq/PortalBerita.git)
 
 ## Screenshot
